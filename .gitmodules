@@ -1,0 +1,12 @@
+[submodule "dialog/caveman"]
+	path = dialog/caveman
+	url = https://github.com/JuliusBrussee/caveman
+	branch = main
+[submodule "dialog/i-have-adhd"]
+	path = dialog/i-have-adhd
+	url = https://github.com/ayghri/i-have-adhd.git
+	branch = main
+[submodule "upstream/hermes-agent"]
+	path = upstream/hermes-agent
+	url = https://github.com/NousResearch/hermes-agent.git
+	branch = main
